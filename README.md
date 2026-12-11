@@ -8,6 +8,9 @@ https://www.youtube.com/watch?v=lA5_OFHIyl4 su windows
 
 https://www.youtube.com/watch?v=tV349PgnwrM su debian
 
+# Come ottenere l'app sempre aggiornata tra una ricompilazione e l'altra
+https://www.youtube.com/watch?v=-h6lYc9GolA
+
 ## Come installare
 
 ### Su unix
